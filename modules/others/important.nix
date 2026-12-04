@@ -17,7 +17,12 @@
 
     security.rtkit.enable = true;
 
-    nixpkgs.config.allowUnfree = true;
+    nixpkgs.config = {
+        allowUnfree = true;
+        permittedInsecurePackages = [
+            "python3.14-pybars3-0.9.7"
+        ];
+    };
 
     programs.nix-ld = {
         enable = true;
