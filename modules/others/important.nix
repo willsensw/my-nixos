@@ -22,6 +22,9 @@
         permittedInsecurePackages = [
             "python3.14-pybars3-0.9.7"
         ];
+        problems.handlers = {
+            "gtk+".broken = "warn";
+        };
     };
 
     programs.nix-ld = {
