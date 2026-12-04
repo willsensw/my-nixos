@@ -13,6 +13,5 @@
     protonup-qt
     protonplus
     prismlauncher
-    pvzge
   ];
 }
